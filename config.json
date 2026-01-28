@@ -1,0 +1,14 @@
+{
+  "tracking": {
+    "script": "https://ih.volqani.online/track.js?rtkcmpid=697a6acce6c21162cca1bf08"
+  },
+  "vsl": {
+    "clickUrl": "https://ih.volqani.online/click",
+    "playerId": "vid-68d71e71096c154d171f521e",
+    "playerScript": "https://scripts.converteai.net/0c720c90-e7e2-43bb-bf68-a9f95307d607/players/68d71e71096c154d171f521e/v4/player.js",
+    "smartPlayerScript": "https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js"
+  },
+  "cta": {
+    "delay": 1671000
+  }
+}
